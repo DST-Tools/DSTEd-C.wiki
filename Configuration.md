@@ -3,4 +3,5 @@ The configuration will be saved in the installation directory of `DSTEd` with th
 
 ### Entries / Values
 ***STEAM_PATH***
+
 ***LANGUAGE***
